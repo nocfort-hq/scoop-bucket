@@ -1,0 +1,24 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nocfort-hq/pansophical/releases/download/v0.1.0/pansophical_0.1.0_windows_amd64.zip",
+            "bin": [
+                "nocfort-adr.exe",
+                "pansophical.exe"
+            ],
+            "hash": "33c8315acac64902cfebf45d11c72f34a833eeaf1e7bd20842a3f8b445db8f6f"
+        },
+        "arm64": {
+            "url": "https://github.com/nocfort-hq/pansophical/releases/download/v0.1.0/pansophical_0.1.0_windows_arm64.zip",
+            "bin": [
+                "nocfort-adr.exe",
+                "pansophical.exe"
+            ],
+            "hash": "3f3285ce24cfd9b4cec863bd4b209e80f30be71a4b6e320f375f2b7c63ea0d7b"
+        }
+    },
+    "homepage": "https://nocfort.com/pansophical/",
+    "license": "Apache-2.0",
+    "description": "Record what an AI agent really did, in signed, tamper-evident files"
+}
