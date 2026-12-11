@@ -1,21 +1,21 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nocfort-hq/pansophical/releases/download/v0.1.0/pansophical_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/nocfort-hq/pansophical/releases/download/v0.2.0/pansophical_0.2.0_windows_amd64.zip",
             "bin": [
                 "nocfort-adr.exe",
                 "pansophical.exe"
             ],
-            "hash": "33c8315acac64902cfebf45d11c72f34a833eeaf1e7bd20842a3f8b445db8f6f"
+            "hash": "cf99124c4315ec66702d2463038c4cc359c504ca8e9ae9dc7bddc243a1591527"
         },
         "arm64": {
-            "url": "https://github.com/nocfort-hq/pansophical/releases/download/v0.1.0/pansophical_0.1.0_windows_arm64.zip",
+            "url": "https://github.com/nocfort-hq/pansophical/releases/download/v0.2.0/pansophical_0.2.0_windows_arm64.zip",
             "bin": [
                 "nocfort-adr.exe",
                 "pansophical.exe"
             ],
-            "hash": "3f3285ce24cfd9b4cec863bd4b209e80f30be71a4b6e320f375f2b7c63ea0d7b"
+            "hash": "523228fab8f0a2b167f34d2589e983668e1e9ccb4202d0103d4c86871be39112"
         }
     },
     "homepage": "https://nocfort.com/pansophical/",
